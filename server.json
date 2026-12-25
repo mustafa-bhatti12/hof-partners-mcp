@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.hof-partners.www/accounting",
+  "title": "HOF Partners",
+  "description": "Dubai accounting and tax firm: services, fees in AED, FAQs and consultation requests. No sign-in.",
+  "version": "1.2.0",
+  "websiteUrl": "https://www.hof-partners.com/ai-connector/",
+  "icons": [
+    {
+      "src": "https://www.hof-partners.com/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://www.hof-partners.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.hof-partners.com/mcp/"
+    }
+  ]
+}

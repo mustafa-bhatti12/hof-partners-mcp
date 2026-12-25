@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hof-partners": {
+      "type": "http",
+      "url": "https://www.hof-partners.com/mcp/"
+    }
+  }
+}

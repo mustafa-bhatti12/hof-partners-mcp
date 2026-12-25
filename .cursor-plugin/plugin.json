@@ -1,0 +1,10 @@
+{
+  "name": "hof-partners",
+  "description": "Look up HOF Partners' accounting and tax services, UAE fees in AED and FAQs, and request a free consultation.",
+  "version": "1.2.0",
+  "author": { "name": "HOF Partners", "email": "info@hof-partners.com" },
+  "homepage": "https://www.hof-partners.com/ai-connector/",
+  "repository": "https://github.com/HOF-Engineering/hof-partners-mcp",
+  "keywords": ["accounting", "vat", "corporate-tax", "uae", "dubai"],
+  "mcpServers": "./mcp.json"
+}
